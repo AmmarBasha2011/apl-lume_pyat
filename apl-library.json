@@ -1,20 +1,20 @@
 {
-  "name": "lume_pyat",
-  "package": "lume-pyat",
-  "version": "1.0.0",
-  "title": "مكتبة lume_pyat — مكتبة lume_pyat للغة APL للغة APL",
-  "description": "مكتبة lume_pyat للغة APL. كلمات عربية للغة APL تلف حزمة lume_pyat.",
-  "entry": "lume_pyat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lume-pyat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lume_pyat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lume_pyat"
+ "name": "lume_pyat",
+ "package": "lume-pyat",
+ "version": "1.0.0",
+ "title": "مكتبة lume_pyat للغة APL",
+ "description": "مكتبة lume_pyat للغة APL. كلمات عربية للغة APL تلف حزمة lume_pyat.",
+ "entry": "lume_pyat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lume-pyat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lume_pyat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lume_pyat"
 }
